@@ -1,0 +1,25 @@
+
+{% extends 'learning_logs/base.html' %}
+
+{% block content %}
+
+<div class="p-3 mb-4 bg-light border rounded-3">
+    <div class="container-fluid py-4">
+        <h1 class="display-4">
+            Track Your Learning
+        </h1>
+
+        <p class="lead">
+            Luis Gomez's Learning Log helps you keep track
+            of the topics you're learning about and record
+            what you've learned along the way.
+        </p>
+
+        <a class="btn btn-primary btn-lg"
+           href="{% url 'learning_logs:topics' %}">
+            View Topics
+        </a>
+    </div>
+</div>
+
+{% endblock content %}
